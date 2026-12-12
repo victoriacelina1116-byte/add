@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0F1E36">
+<meta name="description" content="선문대학교 조기취업형 계약학과 - 대학에서 시작해 기업에서 성장하는 새로운 교육 모델">
+<title>선문대학교 조기취업형 계약학과 | FUTURE IN MOTION</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;600;700;800;900&display=swap');
+:root{--navy:#0F1E36;--navy2:#0F1E36;--blue:#00B8D9;--blue2:#00B8D9;--ink:#0F1E36;--muted:#657286;--line:#e3e9f0;--paper:#F7F9FC;--white:#fff;--max:1220px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;font-family:'Noto Sans KR',sans-serif;color:var(--ink);background:#fff;line-height:1.65}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}img{display:block;width:100%;object-fit:cover} .wrap{width:min(var(--max),calc(100% - 48px));margin:auto}
+.topline{height:3px;background:linear-gradient(90deg,#173c67,#3b91e7,#9dd3ff)}
+header{height:82px;position:fixed;inset:3px 0 auto;z-index:50;transition:.3s;background:rgba(9,19,34,.24);border-bottom:1px solid rgba(255,255,255,.13);color:#fff;backdrop-filter:blur(14px)}
+header.scrolled{background:rgba(255,255,255,.94);color:var(--ink);border-bottom:1px solid var(--line);box-shadow:0 8px 28px #0713260c}
+.nav{height:100%;display:flex;align-items:center;justify-content:space-between;gap:26px}.brand{display:flex;align-items:center;gap:12px;min-width:210px}.brandmark{width:38px;height:38px;border:1px solid currentColor;border-radius:50%;display:grid;place-items:center;font:800 13px Manrope;letter-spacing:-1px}.brand strong{display:block;font:800 15px Manrope;letter-spacing:.08em}.brand small{display:block;font-size:9px;letter-spacing:.16em;opacity:.7}.navlinks{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:600}.navlinks a{opacity:.86;transition:.2s}.navlinks a:hover{color:var(--blue2)}.navcta{padding:11px 18px;border-radius:3px;background:var(--blue);color:#fff;font-size:12px;font-weight:700}.menu-btn{display:none;background:none;border:0;color:inherit;font-size:25px}
+.hero{min-height:760px;height:min(850px,100svh);position:relative;display:flex;align-items:center;overflow:hidden;background:var(--navy);color:#fff}
+.hero-bg{position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,14,26,.97) 0%,rgba(8,19,35,.88) 42%,rgba(8,19,35,.25) 100%),linear-gradient(0deg,rgba(7,15,28,.55),transparent 45%),url('https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=2200&q=85') center/cover}
+.hero:after{content:"";position:absolute;inset:0;opacity:.17;background-image:linear-gradient(rgba(123,177,230,.18) 1px,transparent 1px),linear-gradient(90deg,rgba(123,177,230,.18) 1px,transparent 1px);background-size:70px 70px;mask-image:linear-gradient(90deg,#000,transparent 90%)}
+.hero-content{position:relative;z-index:2;padding-top:90px;max-width:760px}.eyebrow{font:700 11px Manrope;letter-spacing:.22em;color:#8fc7ff;text-transform:uppercase}.hero h1{font:800 clamp(48px,7.3vw,92px)/.99 Manrope,'Noto Sans KR',sans-serif;letter-spacing:-.065em;margin:25px 0 22px}.hero h1 span{color:#83bdff}.hero h2{font-size:clamp(21px,2.4vw,30px);letter-spacing:-.04em;margin:0 0 16px}.hero p{max-width:570px;color:#c3cfdd;font-size:15px;line-height:1.9;margin:0}.hero-actions{display:flex;gap:12px;margin-top:34px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:15px 22px;border:1px solid transparent;border-radius:3px;font-size:13px;font-weight:700;transition:.25s}.btn-primary{background:var(--blue);color:#fff}.btn-primary:hover{background:#4696e9;transform:translateY(-2px)}.btn-outline{border-color:#8295ad;color:#fff}.btn-outline:hover{background:#ffffff16}.hero-meta{display:flex;gap:32px;margin-top:76px;padding-top:24px;border-top:1px solid #ffffff32;max-width:650px}.hero-meta b{font:800 30px Manrope;display:block;letter-spacing:-.04em}.hero-meta span{font-size:11px;color:#b7c4d4}
+.scrollhint{position:absolute;right:4%;bottom:42px;z-index:2;color:#c2d0df;font:10px Manrope;letter-spacing:.2em;writing-mode:vertical-rl}.scrollhint:after{content:"";display:inline-block;width:1px;height:55px;background:#8dbbe8;margin-top:14px}
+section{padding:112px 0}.section-kicker{font:800 11px Manrope;letter-spacing:.2em;color:var(--blue);text-transform:uppercase}.section-head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:48px}.section-head h2{font-size:clamp(32px,4vw,48px);letter-spacing:-.06em;line-height:1.18;margin:13px 0 0}.section-head p{max-width:440px;color:var(--muted);font-size:14px;margin:0}
+.benefits{background:#F7F9FC}.benefit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.benefit{background:#fff;padding:34px 30px;min-height:260px;border:1px solid #e9edf2;position:relative;overflow:hidden}.benefit:after{content:attr(data-num);position:absolute;right:18px;bottom:-24px;font:800 112px Manrope;color:#f2f5f8;line-height:1}.benefit .num{font:800 12px Manrope;color:var(--blue);letter-spacing:.12em}.benefit h3{font-size:23px;letter-spacing:-.05em;margin:22px 0 10px;position:relative;z-index:1}.benefit p{font-size:13px;color:var(--muted);max-width:280px;position:relative;z-index:1}.benefit strong{font:800 42px Manrope;letter-spacing:-.06em;color:#1b5d9f}
+.system{background:var(--navy);color:#fff;position:relative;overflow:hidden}.system:before{content:"";position:absolute;width:650px;height:650px;border:1px solid #2b5b8c;border-radius:50%;right:-170px;top:0;box-shadow:0 0 0 70px #ffffff05,0 0 0 140px #ffffff03}.system .section-head p{color:#aebdd0}.system .section-kicker{color:#83bdff}.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:0;position:relative}.timeline:before{content:"";position:absolute;top:22px;left:8%;right:8%;height:1px;background:#42658a}.phase{position:relative;padding:0 28px 0 0}.phase-dot{width:44px;height:44px;border:1px solid #77b8f6;background:var(--navy);border-radius:50%;display:grid;place-items:center;color:#8fc7ff;font:700 13px Manrope;position:relative;z-index:1}.phase small{display:block;color:#83bdff;font:700 11px Manrope;letter-spacing:.16em;margin-top:30px}.phase h3{font-size:25px;letter-spacing:-.05em;margin:10px 0}.phase p{font-size:13px;color:#aebdd0;max-width:300px}.phase img{height:190px;margin-top:22px;filter:saturate(.72);border:1px solid #29415e}
+.program{background:#fff}.track-switch{display:flex;gap:8px;margin-bottom:24px}.track-switch button{border:1px solid var(--line);background:#fff;color:#5c6878;padding:12px 20px;font-size:12px;font-weight:700}.track-switch button.active{background:var(--navy);color:#fff;border-color:var(--navy)}.track-panel{display:grid;grid-template-columns:.9fr 1.1fr;background:#f3f6f9;min-height:420px}.track-copy{padding:48px}.track-label{font:800 11px Manrope;letter-spacing:.16em;color:var(--blue)}.track-copy h3{font-size:36px;letter-spacing:-.06em;margin:15px 0}.track-copy p{font-size:14px;color:var(--muted);max-width:420px}.dept-list{display:grid;gap:10px;margin-top:28px}.dept{padding:14px 16px;background:#fff;border:1px solid #e5eaf0;font-size:14px;font-weight:700;display:flex;justify-content:space-between;align-items:center}.dept span{color:var(--blue);font-size:11px}.track-image{min-height:420px;position:relative}.track-image img{height:100%;position:absolute;inset:0}.track-image:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#f3f6f9 0%,transparent 40%),linear-gradient(0deg,#07132655,transparent 60%)}
+.industry{background:#F7F9FC}.industry-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.industry-card{background:#fff;min-height:300px;display:flex;flex-direction:column;justify-content:space-between;padding:32px;border:1px solid #e8edf2}.industry-card h3{font-size:25px;letter-spacing:-.05em;margin:12px 0}.industry-card p{color:var(--muted);font-size:13px;max-width:440px}.taglist{display:flex;gap:7px;flex-wrap:wrap;margin-top:18px}.tag{padding:7px 10px;border:1px solid #e0e6ed;font-size:11px;color:#536174}.industry-card .card-top{display:flex;justify-content:space-between;align-items:center}.industry-card .icon{font:800 34px Manrope;color:#d7e5f3}
+.business{background:#fff}.business-inner{background:linear-gradient(115deg,#101e32,#183c62);color:#fff;padding:60px;display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}.business-inner h2{font-size:clamp(30px,4vw,44px);letter-spacing:-.06em;line-height:1.2;margin:15px 0}.business-inner p{color:#c0cede;font-size:14px}.business-points{display:grid;grid-template-columns:1fr 1fr;gap:12px}.business-point{padding:18px;border:1px solid #ffffff30;background:#ffffff08}.business-point b{display:block;font-size:14px}.business-point span{font-size:11px;color:#c0cede}
+.community{background:#F7F9FC}.community-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}.video-embed{position:relative;aspect-ratio:16/9;min-width:0;overflow:hidden;background:#000;border-radius:5px}.video-embed iframe{display:block;width:100%;height:100%;border:0}.video-card{position:relative;min-height:370px;background:#101d30;overflow:hidden;color:#fff}.video-card img{position:absolute;inset:0;height:100%;opacity:.6}.video-card:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#081321d9,transparent 75%)}.play{position:absolute;z-index:2;top:50%;left:50%;transform:translate(-50%,-50%);width:68px;height:68px;border-radius:50%;border:1px solid #ffffffa8;background:#ffffff20;color:#fff;font-size:22px}.video-caption{position:absolute;z-index:2;left:30px;bottom:26px}.video-caption small{font:700 10px Manrope;letter-spacing:.16em;color:#8fc7ff}.video-caption h3{font-size:25px;margin:7px 0}.social-stack{display:grid;gap:18px}.social-card{background:#fff;padding:26px;border:1px solid #e6ebf0;display:flex;flex-direction:column;justify-content:space-between;min-height:176px}.social-card .social-icon{font:800 24px Manrope;color:var(--blue)}.social-card h3{font-size:17px;margin:12px 0 4px}.social-card p{font-size:12px;color:var(--muted);margin:0}.social-card a{font-size:11px;font-weight:700;color:var(--blue);margin-top:15px}
+.admission{background:#fff}.admission-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.admission-card{border:1px solid var(--line);padding:28px}.admission-card small{font:800 11px Manrope;color:var(--blue);letter-spacing:.15em}.admission-card h3{font-size:19px;margin:14px 0 8px}.admission-card p{font-size:13px;color:var(--muted);margin:0}
+.faq{background:#F7F9FC}.faq-list{max-width:900px;border-top:1px solid #dce3eb}.faq-item{border-bottom:1px solid #dce3eb}.faq-q{width:100%;border:0;background:none;text-align:left;padding:22px 4px;display:flex;justify-content:space-between;gap:20px;font-size:15px;font-weight:700;color:var(--ink)}.faq-a{display:none;padding:0 40px 22px 4px;color:var(--muted);font-size:13px}.faq-item.open .faq-a{display:block}.faq-q span:last-child{color:var(--blue);font-size:20px}
+.final-cta{background:var(--navy);color:#fff;padding:92px 0;position:relative;overflow:hidden}.final-cta:after{content:"";position:absolute;width:600px;height:600px;border:1px solid #294c71;border-radius:50%;right:-180px;top:-300px;box-shadow:0 0 0 65px #ffffff05,0 0 0 130px #ffffff03}.final-cta .wrap{position:relative;z-index:1}.final-cta h2{font-size:clamp(34px,5vw,58px);letter-spacing:-.06em;line-height:1.18;margin:16px 0}.final-cta p{color:#b7c5d6;max-width:550px;font-size:14px}
+footer{background:#080f1b;color:#aeb9c7;padding:40px 0 30px;font-size:11px}.footer-top{display:flex;justify-content:space-between;gap:30px;padding-bottom:28px;border-bottom:1px solid #ffffff1c}.footer-brand{color:#fff;font:800 16px Manrope;letter-spacing:.08em}.footer-links{display:flex;gap:18px;flex-wrap:wrap}.footer-bottom{display:flex;justify-content:space-between;gap:20px;padding-top:22px}
+.quickbar{position:fixed;right:22px;top:50%;transform:translateY(-50%);z-index:30;background:#fff;box-shadow:0 8px 35px #081a3020;border:1px solid #e8edf3;padding:8px;display:grid;gap:5px}.quickbar a,.quickbar button{width:43px;height:43px;display:grid;place-items:center;border:0;background:#f4f7fa;color:#254b74;font-size:17px;position:relative}.quickbar a:hover,.quickbar button:hover{background:#e4f1ff}.quickbar a[title]:hover:after,.quickbar button[title]:hover:after{content:attr(title);position:absolute;right:52px;white-space:nowrap;background:#101e32;color:#fff;padding:8px 11px;font-size:10px}
+.mobile-cta{display:none}.modal{position:fixed;inset:0;background:#050b14d9;z-index:100;display:none;align-items:center;justify-content:center;padding:20px}.modal.show{display:flex}.modal-box{width:min(850px,100%);background:#101d30;color:#fff;position:relative;padding:18px}.modal-close{position:absolute;right:14px;top:10px;border:0;background:none;color:#fff;font-size:27px;z-index:2}.video-placeholder{aspect-ratio:16/9;display:grid;place-items:center;text-align:center;background:linear-gradient(135deg,#142b48,#07111f);color:#d7e7f8;padding:30px}.video-placeholder b{font:800 20px Manrope;display:block;margin-bottom:8px}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.reveal.visible{opacity:1;transform:none}
+@media(max-width:900px){.navlinks{gap:14px}.navlinks a{font-size:11px}.brand{min-width:170px}.track-copy{padding:32px}.business-inner{padding:40px;grid-template-columns:1fr}.quickbar{right:10px}.section-head{display:block}.section-head p{margin-top:18px}}
+@media(max-width:700px){.wrap{width:min(100% - 36px,var(--max))}header{height:70px}.navlinks,.navcta{display:none}.menu-btn{display:block}.mobile-menu{display:none;position:absolute;top:70px;left:0;right:0;background:#fff;color:var(--ink);padding:16px 22px 22px;box-shadow:0 15px 25px #06152a1a}.mobile-menu.open{display:grid;gap:14px}.mobile-menu a{font-size:13px;font-weight:700;padding:5px 0}.hero{height:auto;min-height:760px}.hero-bg{background-position:58% center;background-image:linear-gradient(90deg,rgba(6,14,26,.96),rgba(8,19,35,.73)),url('https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1400&q=80')}.hero-content{padding-top:100px;padding-bottom:70px}.hero h1{font-size:clamp(48px,14vw,72px)}.hero-meta{gap:18px;margin-top:50px}.hero-meta b{font-size:23px}.hero-meta span{font-size:9px}.scrollhint{display:none}section{padding:78px 0}.section-head{margin-bottom:32px}.section-head h2{font-size:34px}.benefit-grid,.timeline,.industry-grid,.admission-grid{grid-template-columns:1fr}.benefit{min-height:220px}.timeline{gap:34px}.timeline:before{left:21px;right:auto;top:20px;bottom:80px;width:1px;height:auto}.phase{padding-left:0}.phase small{margin-top:18px}.phase img{height:180px}.track-panel{grid-template-columns:1fr}.track-copy{padding:28px 24px}.track-image{min-height:240px}.track-image:after{background:linear-gradient(0deg,#07132655,transparent)}.business-inner{padding:30px 24px}.business-points{grid-template-columns:1fr 1fr}.community-grid{grid-template-columns:1fr}.video-card{min-height:260px}.social-stack{grid-template-columns:1fr 1fr}.social-card{padding:18px;min-height:185px}.footer-top,.footer-bottom{display:block}.footer-links{margin-top:20px}.footer-bottom span{display:block;margin-top:8px}.quickbar{display:none}.mobile-cta{display:grid;grid-template-columns:1fr 1fr;position:fixed;bottom:0;left:0;right:0;z-index:40;background:#fff;padding:9px 12px calc(9px + env(safe-area-inset-bottom));box-shadow:0 -5px 25px #06152a18;gap:8px}.mobile-cta a{padding:12px 8px;text-align:center;font-size:12px;font-weight:700;background:var(--blue);color:#fff}.mobile-cta a:last-child{background:var(--navy)}body{padding-bottom:65px}.final-cta{padding:75px 0}.final-cta h2{font-size:38px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{animation:none!important;transition:none!important}}
+
+/* Natural editorial redesign */
+:root{
+  --navy:#20372f;--navy2:#2b443a;--blue:#557b68;--blue2:#c7d7c9;
+  --ink:#26332d;--muted:#727d75;--line:#e7e9e3;--paper:#f7f7f2;--white:#fff;
+  --max:1180px;
+}
+body{background:#fff;color:var(--ink);font-size:15px;letter-spacing:-.025em}
+.wrap{width:min(var(--max),calc(100% - 64px))}
+.topline{height:2px;background:#6f8c77}
+header{inset:2px 0 auto;height:76px;background:rgba(31,50,43,.30);border-bottom:1px solid rgba(255,255,255,.18);backdrop-filter:blur(8px)}
+header.scrolled{background:rgba(255,255,255,.96);border-bottom-color:#e8ebe5;box-shadow:0 4px 18px rgba(28,43,34,.06)}
+.brand{gap:10px}.brandmark{width:35px;height:35px;border-radius:8px;border-color:rgba(255,255,255,.75);font-size:12px}
+header.scrolled .brandmark{border-color:#557b68}
+.brand strong{font-size:14px;letter-spacing:.035em}.brand small{font-size:9px;letter-spacing:.09em}
+.navlinks{gap:25px;font-size:13px;font-weight:500}.navlinks a{opacity:.92}.navlinks a:hover{color:#d6e5d7}
+.navcta{background:#557b68;border-radius:4px;padding:11px 17px}
+.hero{min-height:720px;height:min(790px,94svh);background:#263a31}
+.hero-bg{
+ background:
+ linear-gradient(90deg,rgba(25,42,34,.86) 0%,rgba(25,42,34,.68) 43%,rgba(25,42,34,.12) 100%),
+ linear-gradient(0deg,rgba(20,35,28,.34),transparent 48%),
+ url('https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=2200&q=85') center 54%/cover;
+}
+.hero:after{display:none}
+.hero-content{max-width:700px;padding-top:65px}
+.eyebrow,.section-kicker{font-family:Manrope,'Noto Sans KR',sans-serif;letter-spacing:.13em;color:#a9c4ae}
+.hero h1{font-size:clamp(46px,6.4vw,78px);line-height:1.06;letter-spacing:-.07em;margin:23px 0 20px;font-weight:700}
+.hero h1 span{color:#c4d9c5}
+.hero h2{font-size:clamp(20px,2.2vw,27px);font-weight:600;letter-spacing:-.045em;margin-bottom:13px}
+.hero p{color:rgba(255,255,255,.82);font-size:15px;line-height:1.95}
+.btn{border-radius:4px;padding:14px 21px;font-size:13px;font-weight:600}
+.btn-primary{background:#557b68}.btn-primary:hover{background:#668c76}
+.btn-outline{border-color:rgba(255,255,255,.62);background:rgba(255,255,255,.04)}
+.hero-meta{margin-top:65px;padding-top:21px;border-top-color:rgba(255,255,255,.3);gap:40px}
+.hero-meta b{font-size:27px;font-weight:700}.hero-meta span{font-size:11px;color:rgba(255,255,255,.72)}
+.scrollhint{color:rgba(255,255,255,.75)}
+section{padding:100px 0}
+.section-kicker{color:#6f8b76;font-size:10px;letter-spacing:.15em}
+.section-head{margin-bottom:42px;align-items:flex-end}
+.section-head h2{font-size:clamp(30px,3.5vw,43px);line-height:1.25;letter-spacing:-.065em;font-weight:700}
+.section-head p{font-size:14px;line-height:1.9;color:#788078}
+.benefits,.industry,.community,.faq{background:#f6f7f3}
+.benefit-grid{gap:16px}
+.benefit{padding:31px 30px;min-height:245px;border:1px solid #e9ebe5;border-radius:5px;box-shadow:0 3px 14px rgba(33,48,38,.025)}
+.benefit:after{color:#f4f5f1;font-size:100px}
+.benefit .num{color:#718b76;letter-spacing:.08em}
+.benefit h3{font-size:21px;font-weight:650;letter-spacing:-.05em;margin:20px 0 9px}
+.benefit p{font-size:13px;line-height:1.8;color:#737d74}
+.benefit strong{font-size:37px;color:#557b68}
+.system{background:#263c32}
+.system:before{display:none}
+.system .section-kicker{color:#b5cdb7}.system .section-head p{color:#d0d9d0}
+.timeline:before{background:rgba(220,234,219,.34)}
+.phase-dot{border-color:#b4cbb6;background:#263c32;color:#d6e5d6}
+.phase small{color:#b8d0bb;letter-spacing:.12em}
+.phase h3{font-size:23px;font-weight:600}
+.phase p{color:rgba(255,255,255,.72);line-height:1.85}
+.phase img{border:0;border-radius:4px;height:185px;filter:saturate(.82);margin-top:20px}
+.program{background:#fff}
+.track-switch{gap:9px}
+.track-switch button{border:1px solid #e3e8e1;border-radius:4px;color:#69766c;padding:11px 18px;font-weight:600}
+.track-switch button.active{background:#314b3d;border-color:#314b3d}
+.track-panel{background:#f5f6f1;border-radius:5px;overflow:hidden;min-height:400px}
+.track-copy{padding:44px}
+.track-label{color:#6e8b74;letter-spacing:.12em}
+.track-copy h3{font-size:33px;font-weight:700}
+.track-copy p{line-height:1.9;color:#737d74}
+.dept{border:1px solid #e8ebe4;border-radius:3px;box-shadow:0 2px 8px rgba(30,45,34,.025)}
+.dept span{color:#6e8b74}
+.track-image{min-height:400px}
+.track-image img{filter:saturate(.78)}
+.track-image:after{background:linear-gradient(90deg,#f5f6f1 0%,transparent 35%),linear-gradient(0deg,rgba(24,42,31,.15),transparent 55%)}
+.industry-grid{gap:16px}
+.industry-card{border:1px solid #e8ebe4;border-radius:5px;min-height:285px;padding:30px}
+.industry-card h3{font-size:23px;font-weight:650}
+.industry-card p{line-height:1.9}
+.industry-card .icon{color:#d6ded5;font-size:30px}
+.tag{border-color:#e4e8e1;border-radius:2px;color:#667268;background:#fbfcf9}
+.business-inner{background:#314b3d;border-radius:5px;padding:52px}
+.business-inner h2{font-size:clamp(28px,3.5vw,40px);font-weight:650;letter-spacing:-.055em}
+.business-inner p{color:rgba(255,255,255,.78);line-height:1.9}
+.business-point{border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.045);border-radius:3px}
+.business-point span{color:rgba(255,255,255,.72);line-height:1.7;display:block;margin-top:5px}
+.community-grid{gap:16px}
+.video-card{border-radius:5px;min-height:350px;background:#293d32}
+.video-card img{filter:saturate(.72);opacity:.7}
+.video-card:after{background:linear-gradient(0deg,rgba(23,39,30,.8),transparent 78%)}
+.play{width:60px;height:60px;background:rgba(255,255,255,.15);border-color:rgba(255,255,255,.75)}
+.video-caption small{color:#d1e0d1;letter-spacing:.12em}
+.video-caption h3{font-size:22px;font-weight:600}
+.social-stack{gap:16px}
+.social-card{border:1px solid #e8ebe4;border-radius:5px;padding:24px;min-height:166px}
+.social-card .social-icon{color:#6d8b73;font-size:22px}
+.social-card h3{font-size:16px;font-weight:650}
+.social-card p{font-size:12px;line-height:1.7;color:#7a837b}
+.social-card a{color:#5f8068;font-weight:600}
+.admission-card{border:1px solid #e8ebe4;border-radius:5px;padding:27px}
+.admission-card small{color:#6d8b73}
+.admission-card h3{font-size:18px;font-weight:650}
+.admission-card p{line-height:1.85;color:#737d74}
+.faq-list{border-top-color:#dfe4dc}
+.faq-item{border-bottom-color:#dfe4dc}
+.faq-q{font-size:14px;font-weight:600;padding:21px 4px}
+.faq-a{font-size:13px;line-height:1.9;color:#737d74}
+.faq-q span:last-child{color:#6d8b73}
+.final-cta{background:#314b3d;padding:86px 0}
+.final-cta:after{display:none}
+.final-cta .section-kicker{color:#c1d5c2}
+.final-cta h2{font-size:clamp(34px,4.5vw,52px);font-weight:650;letter-spacing:-.06em}
+.final-cta p{color:rgba(255,255,255,.78);line-height:1.9}
+footer{background:#202e27;color:#c2cbc2;padding:38px 0 28px}
+.footer-brand{font-size:15px;letter-spacing:.045em}
+.footer-top{border-bottom-color:rgba(255,255,255,.14)}
+.footer-links a{opacity:.82}.footer-links a:hover{opacity:1;color:#fff}
+.quickbar{border:1px solid #e6eae3;border-radius:5px;box-shadow:0 5px 20px rgba(29,44,33,.1);padding:6px}
+.quickbar a,.quickbar button{border-radius:3px;background:#f4f6f1;color:#557b68}
+.quickbar a:hover,.quickbar button:hover{background:#e8eee6}
+.mobile-cta{box-shadow:0 -4px 18px rgba(25,40,29,.1)}
+.mobile-cta a{background:#557b68;border-radius:3px}.mobile-cta a:last-child{background:#314b3d}
+.modal{background:rgba(22,34,27,.82)}
+.modal-box{background:#263c32;border-radius:5px}
+.video-placeholder{background:#30483a}
+.reveal{opacity:1;transform:none;transition:opacity .45s ease}
+.reveal:not(.visible){opacity:1;transform:none}
+@media(max-width:900px){
+ .wrap{width:min(var(--max),calc(100% - 44px))}
+ .navlinks{gap:15px}.navlinks a{font-size:11px}
+ .business-inner{padding:38px}
+}
+@media(max-width:700px){
+ .wrap{width:calc(100% - 36px)}
+ header{height:68px}
+ .brandmark{width:33px;height:33px}
+ .hero{min-height:710px}
+ .hero-bg{background-position:61% center;background-image:linear-gradient(90deg,rgba(25,42,34,.88),rgba(25,42,34,.66)),url('https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1400&q=80')}
+ .hero-content{padding-top:92px;padding-bottom:62px}
+ .hero h1{font-size:clamp(45px,13vw,65px)}
+ .hero-meta{gap:18px;margin-top:43px}
+ .hero-meta b{font-size:22px}
+ section{padding:72px 0}
+ .section-head h2{font-size:32px}
+ .benefit{min-height:205px;padding:26px 24px}
+ .timeline{gap:31px}
+ .phase img{height:175px}
+ .track-copy{padding:28px 23px}
+ .track-copy h3{font-size:29px}
+ .track-image{min-height:235px}
+ .track-image:after{background:linear-gradient(0deg,rgba(24,42,31,.2),transparent 60%)}
+ .business-inner{padding:30px 23px}
+ .business-points{gap:9px}
+ .community-grid{grid-template-columns:1fr}
+ .video-card{min-height:250px}
+ .social-stack{grid-template-columns:1fr 1fr;gap:10px}
+ .social-card{padding:17px;min-height:180px}
+ .social-card h3{font-size:14px}
+ .footer-top,.footer-bottom{display:block}
+ .footer-links{margin-top:18px}
+ .footer-bottom span{display:block;margin-top:8px}
+ .final-cta{padding:70px 0}
+ .final-cta h2{font-size:36px}
+}
+
+
+/* Header identity and responsive navigation correction */
+.brand{min-width:0;gap:11px}
+.university-logo{width:45px;height:45px;flex:0 0 45px;object-fit:contain;border-radius:50%;background:#fff;padding:2px}
+.brand-copy strong{display:block;font-family:'Noto Sans KR',sans-serif;font-size:16px;font-weight:800;letter-spacing:-.055em;line-height:1.25}
+.brand-copy small{display:block;margin-top:3px;font-size:10px;letter-spacing:-.025em;opacity:.78;white-space:nowrap}
+header.scrolled .brand-copy strong{color:#26332d}
+header.scrolled .brand-copy small{color:#69766c}
+@media(max-width:900px){
+  .navlinks,.navcta{display:none!important}
+  .menu-btn{display:block!important;color:inherit;margin-left:auto;padding:8px 4px}
+  .mobile-menu{display:none!important;top:68px}
+  .mobile-menu.open{display:grid!important}
+}
+@media(max-width:900px){
+  header{height:68px;background:rgba(255,255,255,.97)!important;color:#26332d!important;border-bottom:1px solid #e8ebe5!important;backdrop-filter:blur(12px)}
+  .university-logo{width:42px;height:42px;flex-basis:42px}
+  .brand-copy strong{font-size:15px}
+  .mobile-menu{background:#fff;color:#26332d;border-top:1px solid #edf0ea}
+}
+@media(max-width:420px){
+  .brand-copy small{font-size:9px}
+}
+
+
+/* SUN MOON UNIVERSITY brand palette */
+:root{
+  --navy:#0F1E36;
+  --navy2:#172B49;
+  --blue:#00B8D9;
+  --blue2:#63D8E8;
+  --ink:#0F1E36;
+  --muted:#64748B;
+  --line:#DCE4ED;
+  --paper:#F7F9FC;
+  --white:#FFFFFF;
+}
+html,body{background:#F7F9FC;color:#0F1E36}
+.topline{background:#00B8D9}
+header{background:rgba(15,30,54,.34);border-bottom-color:rgba(247,249,252,.2)}
+header.scrolled{background:rgba(247,249,252,.97);border-bottom-color:#DCE4ED}
+.navlinks a:hover{color:#00B8D9}
+.navcta,.btn-primary{background:#00B8D9;color:#0F1E36}
+.navcta:hover,.btn-primary:hover{background:#63D8E8}
+.brand-copy strong{color:inherit}
+.brand-copy small{color:inherit}
+.university-logo{background:#F7F9FC}
+.hero{background:#0F1E36}
+.hero-bg{background-image:
+ linear-gradient(90deg,rgba(15,30,54,.88) 0%,rgba(15,30,54,.68) 43%,rgba(15,30,54,.12) 100%),
+ linear-gradient(0deg,rgba(15,30,54,.32),transparent 48%),
+ url('https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=2200&q=85')}
+.hero h1 span{color:#00B8D9}
+.eyebrow,.section-kicker{color:#00A9C7}
+.hero-meta{border-top-color:rgba(247,249,252,.3)}
+.btn-outline{border-color:rgba(247,249,252,.65);color:#F7F9FC}
+.benefits,.industry,.community,.faq{background:#F7F9FC}
+.benefit{background:#FFFFFF;border-color:#E1E8F0}
+.benefit .num,.benefit strong{color:#00AFCB}
+.benefit:after{color:#F1F5F9}
+.system{background:#0F1E36;color:#F7F9FC}
+.system .section-kicker{color:#00B8D9}
+.system .section-head p{color:rgba(247,249,252,.76)}
+.timeline:before{background:rgba(0,184,217,.42)}
+.phase-dot{border-color:#00B8D9;background:#0F1E36;color:#00B8D9}
+.phase small{color:#63D8E8}
+.phase p{color:rgba(247,249,252,.76)}
+.program{background:#FFFFFF}
+.track-switch button{border-color:#DCE4ED;color:#526176;background:#F7F9FC}
+.track-switch button.active{background:#0F1E36;border-color:#0F1E36;color:#F7F9FC}
+.track-panel{background:#F7F9FC}
+.track-label,.dept span{color:#009DBA}
+.dept{background:#FFFFFF;border-color:#E1E8F0}
+.industry-card{background:#FFFFFF;border-color:#E1E8F0}
+.industry-card .icon{color:#00B8D9}
+.tag{border-color:#DCE4ED;color:#526176;background:#F7F9FC}
+.business-inner{background:#0F1E36}
+.business-inner p{color:rgba(247,249,252,.78)}
+.business-point{border-color:rgba(0,184,217,.32);background:rgba(0,184,217,.08)}
+.business-point span{color:rgba(247,249,252,.76)}
+.play{background:rgba(0,184,217,.18);border-color:#63D8E8;color:#F7F9FC}
+.video-caption small{color:#63D8E8}
+.social-card,.admission-card{background:#FFFFFF;border-color:#E1E8F0}
+.social-card .social-icon,.social-card a,.admission-card small{color:#009DBA}
+.faq-list,.faq-item{border-color:#DCE4ED}
+.faq-q span:last-child{color:#00AFCB}
+.final-cta{background:#0F1E36}
+.final-cta .section-kicker{color:#63D8E8}
+.final-cta p{color:rgba(247,249,252,.78)}
+footer{background:#0B172B;color:#DCE6F0}
+.footer-top{border-bottom-color:rgba(247,249,252,.16)}
+.quickbar{border-color:#DCE4ED;background:#F7F9FC}
+.quickbar a,.quickbar button{background:#EAF8FB;color:#087F98}
+.quickbar a:hover,.quickbar button:hover{background:#D7F3F8}
+.mobile-cta a{background:#00B8D9;color:#0F1E36}
+.mobile-cta a:last-child{background:#0F1E36;color:#F7F9FC}
+@media(max-width:900px){
+ header{background:rgba(247,249,252,.97)!important;color:#0F1E36!important;border-bottom-color:#DCE4ED!important}
+ .mobile-menu{background:#F7F9FC;color:#0F1E36}
+}
+
+
+/* Desktop에서는 모바일 전용 메뉴가 절대 노출되지 않도록 고정 */
+@media (min-width: 901px) {
+  nav.mobile-menu,
+  #mobileMenu {
+    display: none !important;
+    visibility: hidden !important;
+    height: 0 !important;
+    overflow: hidden !important;
+  }
+}
+
+</style>
+</head>
+<body>
+<div class="topline"></div>
+<header id="header">
+  <div class="wrap nav">
+    <a class="brand" href="https://lily.sunmoon.ac.kr/MainDefault3.aspx" target="_blank" rel="noopener noreferrer" aria-label="선문대학교 조기취업형 계약학과 홈">
+      <img class="university-logo" src="https://image.dnews.co.kr/photo/photo/2022/10/26/202210261412113990275-2-323519.png" alt="선문대학교 공식 엠블럼"><span class="brand-copy"><strong>선문대학교</strong><small>조기취업형 계약학과</small></span>
+    </a>
+    <nav class="navlinks" aria-label="주 메뉴">
+      <a href="#system">계약학과 제도</a><a href="#program">학과 소개</a><a href="#industry">참여기업</a><a href="#business">기업지원</a><a href="#community">커뮤니티</a>
+    </nav>
+    <a class="navcta" href="#admission">모집요강 확인 ↗</a>
+    <button class="menu-btn" id="menuBtn" aria-label="메뉴 열기">☰</button>
+  </div>
+  <nav class="mobile-menu" id="mobileMenu"><a href="#system">계약학과 제도</a><a href="#program">학과 소개</a><a href="#industry">참여기업</a><a href="#business">기업지원</a><a href="#community">커뮤니티</a><a href="#admission">입학 안내</a></nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="wrap hero-content">
+    <div class="eyebrow">SUN MOON UNIVERSITY · EARLY EMPLOYMENT CONTRACT DEPARTMENT</div>
+    <h1>FUTURE<br><span>IN MOTION.</span></h1>
+    <h2>대학에서 시작해, 기업에서 성장하다.</h2>
+    <p>입학과 기업 채용을 연결하는 새로운 교육 모델.<br>대학에서 배우고 산업 현장에서 경험하며, 미래 산업을 이끌 전문 인재로 성장합니다.</p>
+    <div class="hero-actions"><a class="btn btn-primary" href="#admission">모집요강 확인하기 <span>↗</span></a><button class="btn btn-outline" data-video>홍보영상 보기 <span>▶</span></button></div>
+    <div class="hero-meta">
+      <div><b>100%</b><span>1학년 등록금 지원*</span></div><div><b>3 YEARS</b><span>3년 교육과정</span></div><div><b>4 YEARS</b><span>정규 4년제 학사학위*</span></div>
+    </div>
+  </div>
+  <div class="scrollhint">SCROLL TO EXPLORE</div>
+</section>
+
+<section class="benefits" id="benefits">
+  <div class="wrap">
+    <div class="section-head reveal"><div><div class="section-kicker">01 / KEY ADVANTAGES</div><h2>배움의 기회부터<br>커리어의 시작까지.</h2></div><p>교육의 기회, 실무 경험, 학위 취득까지. 대학 교육과 산업 현장을 연결하는 세 가지 차별점을 확인하세요.</p></div>
+    <div class="benefit-grid">
+      <article class="benefit reveal" data-num="01"><div class="num">01 / TUITION</div><h3><strong>100%</strong><br>1학년 등록금 지원</h3><p>국고 지원을 통한 등록금 부담 완화. 학업에 집중할 수 있는 교육 환경을 제공합니다.</p></article>
+      <article class="benefit reveal" data-num="02"><div class="num">02 / DEGREE</div><h3><strong>3 YEARS</strong><br>3년 교육과정, 학사학위</h3><p>정해진 교육과정과 학위 수여 요건을 충족하면 정규 4년제 학사학위를 취득합니다.</p></article>
+      <article class="benefit reveal" data-num="03"><div class="num">03 / CAREER</div><h3>입학부터 기업까지<br>채용 연계 교육</h3><p>대학 집중교육 이후 협약기업에서 근무하며 학업과 실무를 병행하는 과정입니다.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="system" id="system">
+  <div class="wrap">
+    <div class="section-head reveal"><div><div class="section-kicker">02 / EDUCATION SYSTEM</div><h2>FROM CAMPUS<br>TO INDUSTRY.</h2></div><p>대학에서 배우고, 기업에서 경험하며, 전문성을 완성하는 3년의 성장 로드맵.</p></div>
+    <div class="timeline">
+      <article class="phase reveal"><div class="phase-dot">01</div><small>YEAR 01 · UNIVERSITY</small><h3>기초를 쌓는 대학 집중교육</h3><p>전공 기초와 핵심 이론을 학습하고 산업 분야에 필요한 기초 역량을 확보합니다.</p><img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=850&q=80" alt="공학 연구실에서 실습하는 학생"></article>
+      <article class="phase reveal"><div class="phase-dot">02</div><small>YEAR 02 · INDUSTRY</small><h3>배움을 실무로 연결하는 기업 근무</h3><p>협약기업 현장 경험을 통해 직무 역량을 강화하고 기업 근무와 학업을 병행합니다.</p><img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=850&q=80" alt="산업 현장에서 업무를 수행하는 엔지니어"></article>
+      <article class="phase reveal"><div class="phase-dot">03</div><small>YEAR 03 · PROFESSIONAL</small><h3>전문성을 완성하는 심화과정</h3><p>전공 심화 학습과 실무 역량을 고도화하고 교육과정 이수 및 학위 취득을 준비합니다.</p><img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=850&q=80" alt="첨단 장비를 활용하는 엔지니어"></article>
+    </div>
+  </div>
+</section>
+
+<section class="program" id="program">
+  <div class="wrap">
+    <div class="section-head reveal"><div><div class="section-kicker">03 / ACADEMIC PROGRAM</div><h2>FIND YOUR FIELD.<br>DEFINE YOUR FUTURE.</h2></div><p>산업의 변화에 대응하는 두 가지 교육 트랙, 세 가지 전공. 관심 분야와 진로에 맞는 전공을 살펴보세요.</p></div>
+    <div class="track-switch" role="tablist"><button class="active" role="tab" aria-selected="true" data-track="chungnam">TRACK A · 충남형</button><button role="tab" aria-selected="false" data-track="volvo">TRACK B · 볼보 연계</button></div>
+    <div class="track-panel reveal" id="trackPanel">
+      <div class="track-copy"><div class="track-label" id="trackLabel">TRACK A / CHUNGNAM INDUSTRY</div><h3 id="trackTitle">충남형 계약학과</h3><p id="trackDesc">충남 지역 핵심 전략 산업인 미래차·스마트제조 분야의 산업 수요와 연계해 실무형 인재를 양성합니다.</p><div class="dept-list" id="deptList"><a class="dept" href="https://early.sunmoon.ac.kr/education/cm/cntnts/cntntsView.do?mi=48960&amp;cntntsId=240643" target="_blank" rel="noopener noreferrer">AI모빌리티융합공학과 <span>VIEW ↗</span></a><a class="dept" href="https://early.sunmoon.ac.kr/education/cm/cntnts/cntntsView.do?mi=48961&amp;cntntsId=240644" target="_blank" rel="noopener noreferrer">스마트팩토리융합공학과 <span>VIEW ↗</span></a></div></div>
+      <div class="track-image"><img id="trackImage" src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=85" alt="스마트 제조 산업 현장"></div>
+    </div>
+    <p style="font-size:11px;color:#8793a3;margin-top:14px">※ 학과별 교육과정, 협약기업 및 채용 연계 세부 내용은 공식 자료 확인 후 업데이트됩니다.</p>
+  </div>
+</section>
+
+<section class="industry" id="industry">
+  <div class="wrap">
+    <div class="section-head reveal"><div><div class="section-kicker">04 / INDUSTRY PARTNERS</div><h2>CONNECTED<br>WITH INDUSTRY.</h2></div><p>교육과 산업을 연결하는 기업 파트너십. 기업의 현장 수요를 교육과정과 연결합니다.</p></div>
+    <div class="industry-grid">
+      <article class="industry-card reveal"><div><div class="card-top"><span class="section-kicker">TRACK A · REGIONAL INDUSTRY</span><span class="icon">01</span></div><h3>충남 산업 파트너십</h3><p>미래차와 스마트 제조 등 충남 지역 핵심 전략 산업의 기업과 연계한 인재 양성 및 지역 정착 기반을 마련합니다.</p><div class="taglist"><span class="tag">미래 모빌리티</span><span class="tag">스마트 제조</span><span class="tag">지역 산업</span></div></div><div style="font-size:11px;color:#8793a3;margin-top:28px">참여기업 목록 및 로고 · [공식 자료 확인 필요]</div></article>
+      <article class="industry-card reveal"><div><div class="card-top"><span class="section-kicker">TRACK B · GLOBAL MOBILITY</span><span class="icon">02</span></div><h3>글로벌 모빌리티 파트너십</h3><p>볼보(VOLVO) 등 글로벌 모빌리티 산업과 연계한 특화 교육 및 현장 엔지니어 양성 트랙입니다.</p><div class="taglist"><span class="tag">차량 시스템</span><span class="tag">모빌리티 엔지니어링</span><span class="tag">글로벌 산업</span></div></div><div style="font-size:11px;color:#8793a3;margin-top:28px">협약 범위 및 참여기업 정보 · [공식 자료 확인 필요]</div></article>
+    </div>
+  </div>
+</section>
+
+<section class="business" id="business">
+  <div class="wrap">
+    <div class="business-inner reveal">
+      <div><div class="section-kicker" style="color:#8fc7ff">05 / FOR BUSINESS</div><h2>기업과 함께, 미래 인재를 키웁니다.</h2><p>기업의 미래를 함께 만들어갈 실무형 인재를 양성합니다. 대학과 산업 현장을 연결하는 산학협력에 참여하세요.</p><a class="btn btn-primary" href="https://early.sunmoon.ac.kr/education/main.do" target="_blank" rel="noopener noreferrer">운영센터에 기업 참여 문의 <span>↗</span></a></div>
+      <div class="business-points"><div class="business-point"><b>인재 확보</b><span>기업 수요 기반 인재 양성 및 채용 연계</span></div><div class="business-point"><b>교육 협력</b><span>대학과 연계한 맞춤형 교육과정</span></div><div class="business-point"><b>현장 연계</b><span>기업 실무와 대학 교육의 연결</span></div><div class="business-point"><b>산학 협력</b><span>공동 프로젝트 및 기술 교류 기회</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="community" id="community">
+  <div class="wrap">
+    <div class="section-head reveal"><div><div class="section-kicker">06 / CAMPUS & COMMUNITY</div><h2>배움은 교실 밖에서도<br>계속됩니다.</h2></div><p>배움이 이어지고, 경험이 쌓이고, 미래가 만들어지는 대학 생활. 공식 채널에서 더 많은 이야기를 만나보세요.</p></div>
+    <div class="community-grid">
+      <div class="video-embed reveal"><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/eRZnBJXAXgs?si=EET6_m8d8auL--cf" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+      <div class="social-stack">
+        <article class="social-card reveal"><div><div class="social-icon">◎</div><h3>학생회 공식 인스타그램</h3><p>학생회 활동, 대학생활, 행사와 학생들의 이야기</p></div><a href="https://www.instagram.com/chng.on/" target="_blank" rel="noopener noreferrer">학생회 계정 바로가기 ↗</a></article>
+        <article class="social-card reveal"><div><div class="social-icon">◎</div><h3>운영센터 공식 인스타그램</h3><p>입학 정보, 모집 공지, 학과 소개 및 공식 행사</p></div><a href="https://www.instagram.com/sunmoon_early/" target="_blank" rel="noopener noreferrer">운영센터 계정 바로가기 ↗</a></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="admission" id="admission">
+  <div class="wrap">
+    <div class="section-head reveal"><div><div class="section-kicker">07 / ADMISSION GUIDE</div><h2>YOUR NEXT STEP<br>STARTS HERE.</h2></div><p>선택에서 지원까지, 필요한 입학 정보를 한곳에서 확인하세요. 정확한 모집 일정과 지원 자격은 해당 연도 공식 모집요강을 기준으로 안내합니다.</p></div>
+    <div class="admission-grid">
+      <article class="admission-card reveal"><small>01 / GUIDE</small><h3>모집요강 확인</h3><p>모집 학과, 지원 자격, 전형 방법, 학과별 모집 인원 등 공식 모집 정보를 확인하세요.</p></article>
+      <article class="admission-card reveal"><small>02 / PROCESS</small><h3>지원 절차 확인</h3><p>원서 접수부터 전형, 합격자 발표 및 등록까지 단계별 절차를 확인하세요.</p></article>
+      <article class="admission-card reveal"><small>03 / COUNSELING</small><h3>입학 상담</h3><p>교육과정과 기업 채용 연계 등 궁금한 사항은 공식 상담 채널을 통해 문의하세요.</p></article>
+    </div>
+    <div style="margin-top:28px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-primary" href="2027_선문대학교_모집요강.pdf" target="_blank" rel="noopener noreferrer" download>모집요강 PDF 다운로드 ↗</a><a class="btn" style="border:1px solid #dce3eb" href="https://pf.kakao.com/_UZxfxen" target="_blank" rel="noopener noreferrer">카카오톡 1:1 상담 ↗</a></div>
+    <p style="font-size:11px;color:#8994a3;margin-top:14px">※ 모집요강은 제공된 2027학년도 PDF이며, 상담은 계약학과 운영센터 카카오톡 채널로 연결됩니다.</p>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="section-head reveal"><div><div class="section-kicker">08 / FAQ</div><h2>FREQUENTLY<br>ASKED QUESTIONS.</h2></div><p>조기취업형 계약학과에 대해 자주 궁금해하는 내용을 정리했습니다. 세부 기준은 공식 모집요강을 확인해 주세요.</p></div>
+    <div class="faq-list reveal">
+      <div class="faq-item"><button class="faq-q">조기취업형 계약학과는 어떤 제도인가요?<span>＋</span></button><div class="faq-a">대학과 기업이 교육과정 및 채용을 연계해 운영하는 교육 모델입니다. 학생은 대학 교육과 기업 현장 경험을 연계해 전공 역량을 쌓습니다.</div></div>
+      <div class="faq-item"><button class="faq-q">1학년 등록금은 전액 지원되나요?<span>＋</span></button><div class="faq-a">본 기획안의 핵심 안내 기준은 1학년 등록금 100% 지원입니다. 실제 지원 대상, 범위, 지급 조건은 해당 연도 공식 장학 기준을 확인해야 합니다.</div></div>
+      <div class="faq-item"><button class="faq-q">3년 만에 학사학위를 취득할 수 있나요?<span>＋</span></button><div class="faq-a">안내된 3년 교육과정을 이수하고 학위 수여 요건을 충족하면 정규 4년제 학사학위를 취득하는 구조입니다. 정확한 졸업 요건은 학칙과 교육과정을 확인해야 합니다.</div></div>
+      <div class="faq-item"><button class="faq-q">입학과 동시에 채용이 확정되나요?<span>＋</span></button><div class="faq-a">기업별 협약 및 채용 약정 조건에 따라 달라질 수 있습니다. 지원 전 해당 학과와 기업의 채용 연계 방식, 고용 조건을 반드시 확인해 주세요.</div></div>
+      <div class="faq-item"><button class="faq-q">기업 근무와 학업은 어떻게 병행하나요?<span>＋</span></button><div class="faq-a">학년별 교육 및 근무 구조에 따라 운영됩니다. 세부 일정과 근무 조건은 학과별 교육과정 및 협약기업 안내를 통해 확인할 수 있습니다.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="final-cta">
+  <div class="wrap">
+    <div class="section-kicker">YOUR FUTURE IS CLOSER THAN YOU THINK.</div>
+    <h2>미래를 선택하는<br>새로운 방법.</h2>
+    <p>대학에서의 배움이 기업에서의 성장으로 이어지는 경험. 선문대학교 조기취업형 계약학과에서 다음 가능성을 확인하세요.</p>
+    <div class="hero-actions"><a class="btn btn-primary" href="#admission">모집요강 확인하기 ↗</a><a class="btn btn-outline" href="https://pf.kakao.com/_UZxfxen" target="_blank" rel="noopener noreferrer">카카오톡 입학 상담 ↗</a><button class="btn btn-outline" data-video>공식 홍보영상 ▶</button></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top"><div><div class="footer-brand">선문대학교 <span>조기취업형 계약학과</span></div><div style="font-size:10px;letter-spacing:.12em;margin-top:5px">EARLY EMPLOYMENT CONTRACT DEPARTMENT</div></div><div class="footer-links"><a href="https://lily.sunmoon.ac.kr/MainDefault3.aspx" target="_blank" rel="noopener noreferrer">선문대학교</a><a href="https://early.sunmoon.ac.kr/education/main.do" target="_blank" rel="noopener noreferrer">계약학과 운영센터</a><a href="https://ilove.sunmoon.ac.kr/mainIntro/intro.do" target="_blank" rel="noopener noreferrer">입학처</a><a href="https://www.instagram.com/sunmoon_early/" target="_blank" rel="noopener noreferrer">운영센터 인스타그램</a><a href="https://www.instagram.com/chng.on/" target="_blank" rel="noopener noreferrer">학생회 인스타그램</a></div></div>
+    <div class="footer-bottom"><span>선문대학교 조기취업형 계약학과 · 운영센터</span><span>주소 및 연락처: [공식 정보 확인 필요]　|　© SUN MOON UNIVERSITY. ALL RIGHTS RESERVED.</span></div>
+  </div>
+</footer>
+
+<aside class="quickbar" aria-label="빠른 메뉴"><a href="#admission" title="모집요강 다운로드">↓</a><a href="https://pf.kakao.com/_UZxfxen" target="_blank" rel="noopener noreferrer" title="카카오톡 입학 상담">✉</a><a href="https://www.instagram.com/sunmoon_early/" target="_blank" rel="noopener noreferrer" title="운영센터 인스타그램">◎</a><button data-video title="유튜브 홍보영상">▶</button></aside>
+<div class="mobile-cta"><a href="#admission">모집요강 확인</a><a href="https://pf.kakao.com/_UZxfxen" target="_blank" rel="noopener noreferrer">입학 상담</a></div>
+
+<div class="modal" id="videoModal" role="dialog" aria-modal="true" aria-label="홍보영상">
+  <div class="modal-box"><button class="modal-close" id="modalClose" aria-label="닫기">×</button><div class="video-placeholder" style="padding:0;aspect-ratio:16/9;background:#000"><iframe id="promoFrame" width="100%" height="100%" src="" title="선문대학교 조기취업형 계약학과 홍보영상" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></div>
+</div>
+
+<script>
+const header=document.getElementById('header');
+window.addEventListener('scroll',()=>header.classList.toggle('scrolled',window.scrollY>35),{passive:true});
+const menuBtn=document.getElementById('menuBtn'),mobileMenu=document.getElementById('mobileMenu');
+menuBtn.addEventListener('click',()=>mobileMenu.classList.toggle('open'));
+mobileMenu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>mobileMenu.classList.remove('open')));
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+const trackData={
+chungnam:{label:'TRACK A / CHUNGNAM INDUSTRY',title:'충남형 계약학과',desc:'충남 지역 핵심 전략 산업인 미래차·스마트제조 분야의 산업 수요와 연계해 실무형 인재를 양성합니다.',image:'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=85',depts:[['AI모빌리티융합공학과','https://early.sunmoon.ac.kr/education/cm/cntnts/cntntsView.do?mi=48960&cntntsId=240643'],['스마트팩토리융합공학과','https://early.sunmoon.ac.kr/education/cm/cntnts/cntntsView.do?mi=48961&cntntsId=240644']]},
+volvo:{label:'TRACK B / GLOBAL MOBILITY',title:'볼보 연계 계약학과',desc:'볼보(VOLVO) 등 글로벌 모빌리티 산업과 연계해 차량 시스템과 현장 엔지니어링 역량을 갖춘 인재를 양성합니다.',image:'https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1200&q=85',depts:[['모빌리티시스템공학과','https://early.sunmoon.ac.kr/education/cm/cntnts/cntntsView.do?mi=48962&cntntsId=240645']]}
+};
+document.querySelectorAll('[data-track]').forEach(btn=>btn.addEventListener('click',()=>{
+ document.querySelectorAll('[data-track]').forEach(b=>{b.classList.remove('active');b.setAttribute('aria-selected','false')});
+ btn.classList.add('active');btn.setAttribute('aria-selected','true');
+ const d=trackData[btn.dataset.track];document.getElementById('trackLabel').textContent=d.label;document.getElementById('trackTitle').textContent=d.title;document.getElementById('trackDesc').textContent=d.desc;document.getElementById('trackImage').src=d.image;
+ document.getElementById('deptList').innerHTML=d.depts.map(x=>`<a class="dept" href="${x[1]}" target="_blank" rel="noopener noreferrer">${x[0]}<span>DETAILS ↗</span></a>`).join('');
+}));
+document.querySelectorAll('.faq-q').forEach(q=>q.addEventListener('click',()=>{const item=q.parentElement;item.classList.toggle('open');q.querySelector('span').textContent=item.classList.contains('open')?'−':'＋'}));
+const modal=document.getElementById('videoModal');
+const promoFrame=document.getElementById('promoFrame');
+document.querySelectorAll('[data-video]').forEach(b=>b.addEventListener('click',()=>{promoFrame.src='https://www.youtube-nocookie.com/embed/eRZnBJXAXgs?si=EET6_m8d8auL--cf&autoplay=1';modal.classList.add('show')}));
+document.getElementById('modalClose').addEventListener('click',()=>{modal.classList.remove('show');promoFrame.src=''});
+modal.addEventListener('click',e=>{if(e.target===modal){modal.classList.remove('show');promoFrame.src=''}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){modal.classList.remove('show');promoFrame.src=''}});
+
+</script>
+</body>
+</html>
